@@ -1,0 +1,23 @@
+#include <stdio.h>  
+  
+int main() {  
+    int i,j;  
+    int tablica [4][4];  
+  
+    printf("Podaj tablica:\n");  
+    for(i=0; i<4; i++) {  
+        for(j=0; j<4; j++)  
+        {  
+            scanf(" %d", &tablica[i][j]);  
+        }  
+    }  
+    for(i=0; i<4; i++) {  
+        for(j=0; j<4; j++)  
+        {  
+            printf("%4d ",tablica[i][j]);  
+        }  
+        printf("\n");  
+    }  
+  
+    return 0;  
+}
